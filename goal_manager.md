@@ -22,5 +22,5 @@ This module is, for now, really basic. An interesting extension would be to inte
 ## Parameters
 
 * _goals/names_: list of goals known by the supervisor (string[])
-* _goals/"goal"_actors_: actors of the goal "goal" (string[])
-* _goals/"goal"_objective_: objectives of the goal "goal" in the form of a list of facts (string[])
+* goals/"goal"_actors: actors of the goal "goal" (string[])
+* goals/"goal"_objective: objectives of the goal "goal" in the form of a list of facts (string[])
