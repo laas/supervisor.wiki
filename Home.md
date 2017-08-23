@@ -27,7 +27,6 @@ There are also few other modules which are not represented in the figure:
 * [data_manager](https://github.com/laas/supervisor/wiki/data_manager): this module allows to concatenate data from different modules into single topics
 * [graphical_interface](https://github.com/laas/supervisor/wiki/graphical_interface): this module brings a graphical interface to the supervisor
 * [launchs](https://github.com/laas/supervisor/wiki/launchs): this modules contains all launch files and scripts useful to use the supervisor as well as some generic parameter files.
-* [tests](https://github.com/laas/supervisor/wiki/tests): this module contains classes to test different parts of the supervisor
 
 ## How to install the supervisor?
 
