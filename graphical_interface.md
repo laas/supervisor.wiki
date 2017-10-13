@@ -14,8 +14,6 @@ The following tabs are available and can be activated/desactivated through param
 
 ## Services and topics
 
-### Provided services
-
 ### Published topics
 * _/graphical_interface/boolAnswer_: answer from the interface to a yes/no question ([std_msgs/Bool](http://docs.ros.org/api/std_msgs/html/msg/Bool.html))
 
