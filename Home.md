@@ -1,6 +1,7 @@
 # SUPERVISOR WIKI (Under construction!)
 
-If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/laas/supervisor/issues)
+If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/laas/supervisor/issues)   
+For developers, a documentation of the code is available using [doxygen](http://www.stack.nl/~dimitri/doxygen/)
 
 ## Overview
 This supervisor has been conceived in the context of a global architecture for Human-Robot Interaction. Its aim is to enable the robot to execute Joint Task with human(s). It is, amoung other, the one in charge of deciding when and how to act or which information to give to the human partner. To do so, it communicates with the other modules of the architecture.
