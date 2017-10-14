@@ -1,4 +1,4 @@
-# SUPERVISOR WIKI (Under construction!)
+# SUPERVISOR WIKI
 
 If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/laas/supervisor/issues)   
 For developers, a documentation of the code is available using [doxygen](http://www.stack.nl/~dimitri/doxygen/)
